@@ -6,6 +6,8 @@ End-to-end analytics project on a telecom and digital-services dataset: data cle
 ![Visualisation](https://img.shields.io/badge/Matplotlib-11557c)
 ![Power BI](https://img.shields.io/badge/Power%20BI-dashboard-F2C811)
 
+https://github.com/user-attachments/assets/2556e3ca-d3d1-4dc1-99d9-b38a91f64fc8
+
 ---
 
 ## Table of Contents
